@@ -53,7 +53,7 @@ Profil polyvalent axé sur la création d'applications web robustes, l'analyse d
 
 ### 🤝 Restons Connectés !
 
-- 💼 **LinkedIn :** [Jorry BLANC](https://www.linkedin.com/in/jorry-blanc-97b56a316/) *(Pense à remplacer par ton vrai lien)*
+- 💼 **LinkedIn :** [Jorry BLANC](https://www.linkedin.com/in/jorry-blanc-97b56a316/) 
 - 📧 **Email :** jorryh2@gmail.com
 - 📍 **Localisation :** Pétion-Ville, Haïti
 
